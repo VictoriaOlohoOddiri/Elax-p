@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0
+}
+
+.hamburger-menu {
+position: relative;
+display: inline-block;
+}
+.our-services{
+    display: flex;
+}
+.service{
+    display: flex;
+}
+.our-services-one{
+    display: flex;
+}
